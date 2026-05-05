@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Happy Birthday!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <main id="app">
+        <section id="screen-loader" class="screen screen-center"></section>
+        <section id="screen-intro" class="screen screen-center hidden">
+            <div class="intro-container">
+                <div class="center-col">
+                    <div class="intro-gif-container">
+                        <img src="PICs_&_GIFs/surprise.gif" class="intro-gif">
+                    </div>
+                    <div class="intro-text">
+                        <h1 class="intro-title">A Cutiepie turned 21 this year!</h1>
+                        <p class="subtitle"><center>Yes, it's YOU! A little surprise awaits...</center></p>
+                    </div>
+                    <div class="button-container">
+                        <button class="gradient-btn" id="btn-start">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 12V3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M7 7h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Open Your Surprise!</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="screen-photos" class="screen hidden">
+            <div class="photos-container">
+                <div class="photos-header">
+                    <h1 class="screen-title"><center>Some Sweet Moments of the birthday Girl💝</center></h1>
+                    <p class="swipe-hint"><center>(Swipe the pics to 👈 direction to see more)</center></p>
+                </div>
+                <div class="swipe-container">
+                    <div id="swipe-area" class="swipe-area"></div>
+                </div>
+                <br>
+                <div class="button-container">
+                    <button class="gradient-btn" id="btn-open-cake">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Get Your Birthday Cake!</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <section id="screen-cake" class="screen hidden">
+            <div class="birthday-balloons">
+                <div class="balloon-cluster left-cluster">
+                    <div class="balloon balloon-1" style="background: radial-gradient(circle at 30% 30%, #ff0000 0%, #cc0000 70%, #990000 100%);"></div>
+                    <div class="balloon balloon-2" style="background: radial-gradient(circle at 30% 30%, #87ceeb 0%, #00bfff 70%, #1e90ff 100%);"></div>
+                    <div class="balloon balloon-3" style="background: radial-gradient(circle at 30% 30%, #00008b 0%, #0000cd 70%, #191970 100%);"></div>
+                    <div class="balloon balloon-4" style="background: radial-gradient(circle at 30% 30%, #ff00ff 0%, #d400d4 70%, #aa00aa 100%);"></div>
+                    <div class="balloon balloon-5" style="background: radial-gradient(circle at 30% 30%, #006400 0%, #228b22 70%, #2e8b57 100%);"></div>
+                    <div class="balloon balloon-6" style="background: radial-gradient(circle at 30% 30%, #7cfc00 0%, #32cd32 70%, #00ff00 100%);"></div>
+                    <div class="balloon balloon-7" style="background: radial-gradient(circle at 30% 30%, #ffff00 0%, #ffd700 70%, #ffcc00 100%);"></div>
+                    <div class="balloon balloon-8" style="background: radial-gradient(circle at 30% 30%, #ff8c00 0%, #ff7f00 70%, #ff6600 100%);"></div>
+                    <div class="balloon balloon-9" style="background: radial-gradient(circle at 30% 30%, #8a2be2 0%, #9400d3 70%, #800080 100%);"></div>
+                    <div class="ribbon-strings">
+                        <div class="ribbon-string"></div>
+                        <div class="ribbon-string"></div>
+                        <div class="ribbon-string"></div>
+                        <div class="ribbon-string"></div>
+                        <div class="ribbon-string"></div>
+                    </div>
+                </div>
+                <div class="balloon-cluster right-cluster">
+                    <div class="balloon balloon-1" style="background: radial-gradient(circle at 70% 30%, #ff006e 0%, #e91e63 70%, #c2185b 100%);"></div>
+                    <div class="balloon balloon-2" style="background: radial-gradient(circle at 70% 30%, #8338ec 0%, #7b1fa2 70%, #4a148c 100%);"></div>
+                    <div class="balloon balloon-3" style="background: radial-gradient(circle at 70% 30%, #fb5607 0%, #e65100 70%, #bf360c 100%);"></div>
+                    <div class="balloon balloon-4" style="background: radial-gradient(circle at 70% 30%, #3a86ff 0%, #2979ff 70%, #0d47a1 100%);"></div>
+                    <div class="balloon balloon-5" style="background: radial-gradient(circle at 70% 30%, #ff9e00 0%, #ff8f00 70%, #ff6f00 100%);"></div>
+                    <div class="balloon balloon-6" style="background: radial-gradient(circle at 70% 30%, #4ecdc4 0%, #26a69a 70%, #00796b 100%);"></div>
+                    <div class="balloon balloon-7" style="background: radial-gradient(circle at 70% 30%, #ffd166 0%, #ffb74d 70%, #ff9800 100%);"></div>
+                    <div class="balloon balloon-8" style="background: radial-gradient(circle at 70% 30%, #06d6a0 0%, #00b894 70%, #00897b 100%);"></div>
+                    <div class="balloon balloon-9" style="background: radial-gradient(circle at 70% 30%, #ef476f 0%, #e91e63 70%, #c2185b 100%);"></div>
+                    <div class="ribbon-strings">
+                        <div class="ribbon-string"></div>
+                        <div class="ribbon-string"></div>
+                        <div class="ribbon-string"></div>
+                        <div class="ribbon-string"></div>
+                        <div class="ribbon-string"></div>
+                    </div>
+                </div>
+            </div>
+            <div id="banners-container" class="birthday-banners"></div>
+            <div class="cake-container">
+                <div id="birthday-note" class="floating-note hidden">Happy Birthday, Siri!</div>
+                <div class="cake-wrapper">
+                    <div class="cake-holder">
+                        <div id="gift-box-container">
+                            <div class="gift-box" id="gift-box">
+                                <div class="box-body">
+                                    <div class="ribbon-vertical"></div>
+                                    <div class="ribbon-horizontal"></div>
+                                </div>
+                                <div class="box-lid">
+                                    <div class="lid-top"></div>
+                                </div>
+                                <div class="bow"></div>
+                                <div class="box-sparkle" id="box-sparkle"></div>
+                            </div>
+                        </div>
+                        <div id="icing-selection" class="icing-selection hidden">
+                            <h3 class="icing-title">Choose Your Icing Flavor</h3>
+                            <div class="icing-options-horizontal">
+                                <button class="icing-option-btn vanilla-btn" data-flavor="vanilla" data-color="#fff3e6">Vanilla</button>
+                                <button class="icing-option-btn strawberry-btn" data-flavor="strawberry" data-color="#ffb6c1">Strawberry</button>
+                                <button class="icing-option-btn butterscotch-btn" data-flavor="butterscotch" data-color="#ffd700">Butterscotch</button>
+                                <button class="icing-option-btn chocolate-btn" data-flavor="chocolate" data-color="#8b4513">Chocolate</button>
+                                <button class="icing-option-btn orange-btn" data-flavor="orange" data-color="#ffa500">Orange</button>
+                            </div>
+                        </div>
+                        <div class="cake hidden" id="cake-revealed">
+                            <div class="plate"></div>
+                            <div class="layer layer-bottom"></div>
+                            <div class="layer layer-middle"></div>
+                            <div class="layer layer-top"></div>
+                            <div class="icing hidden" id="cake-icing"></div>
+                            <div class="drip drip1 hidden" id="drip1"></div>
+                            <div class="drip drip2 hidden" id="drip2"></div>
+                            <div class="drip drip3 hidden" id="drip3"></div>
+                            <div class="candle hidden" id="candle-center"></div>
+                            <div class="candle candle-left hidden" id="candle-left"></div>
+                            <div class="candle candle-right hidden" id="candle-right"></div>
+                        </div>
+                    </div>
+                    <div id="cake-actions" class="action-slot">
+                        <button class="gradient-btn" id="btn-open-box">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 22V12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M3.29 7l8.71 5 8.71-5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Open Your Birthday Box!</span>
+                        </button>
+                        <button class="gradient-btn hidden" id="btn-light" style="display: none;">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M12 2s4 4 4 8a4 4 0 1 1-8 0c0-4 4-8 4-8z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Light the Birthday Candles</span>
+                        </button>
+                        <button class="gradient-btn hidden" id="btn-blow" style="display: none;">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z" stroke="currentColor" stroke-width="1.4"/>
+                                <path d="M19 10v2a7 7 0 0 1-14 0v-2" stroke="currentColor" stroke-width="1.4"/>
+                                <path d="M12 19v4" stroke="currentColor" stroke-width="1.4"/>
+                                <path d="M8 23h8" stroke="currentColor" stroke-width="1.4"/>
+                            </svg>
+                            <span>Blow Out Candles</span>
+                        </button>
+                        <div id="blow-status" class="hidden" style="color: #fff; margin-top: 10px; text-align: center; font-size: 0.9rem; display: none;">
+                            <p>🎤 Blow into your microphone to extinguish the flames!</p>
+                            <div style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 5px;">
+                                <div id="mic-level" style="width: 100px; height: 6px; background: rgba(255,255,255,0.2); border-radius: 3px; overflow: hidden;">
+                                    <div id="mic-level-bar" style="width: 0%; height: 100%; background: linear-gradient(90deg, #ff3cac, #f687b3); transition: width 0.1s;"></div>
+                                </div>
+                                <span id="mic-text" style="font-size: 0.8rem;">Mic: --</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="screen-message" class="screen hidden">
+            <div class="message-container">
+                <h1 class="screen-title"><center>A Special Message Just For You</center></h1>
+                <div class="fixed-width-container">
+                    <div class="message-wrapper">
+                        <div class="message-box">
+                            <div id="message-text" class="message-text hidden"></div>
+                            <div id="message-placeholder" class="message-placeholder">
+                                <p style="color: #6b7280; text-align: center; padding: 2rem; font-style: italic;">Click the button below to reveal your special birthday message...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="message-button-container">
+                    <button class="gradient-btn" id="btn-reveal-message">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Reveal the Special Message</span>
+                    </button>
+                    <button class="gradient-btn hidden" id="btn-celebrate">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                            <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                        <span>Celebrate Your Birthday!</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="Script.js" defer></script>
+</body>
+</html>
